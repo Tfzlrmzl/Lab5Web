@@ -1,101 +1,222 @@
-<!DOCTYPE html>
-<html lang="id">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Form Validasi</title>
-    <style>
-        body { font-family: Arial, sans-serif; margin: 20px; }
-        .form-group { margin-bottom: 15px; }
-        label { display: block; margin-bottom: 5px; }
-        input { width: 100%; padding: 8px; box-sizing: border-box; }
-        .error { color: red; font-size: 0.9em; display: none; }
-        button { padding: 10px 20px; background: #007bff; color: white; border: none; cursor: pointer; }
-        button:hover { background: #0056b3; }
-    </style>
+    <title>alert box</title>
 </head>
 <body>
-    <h2>Form Registrasi</h2>
-    <form id="registrationForm">
-        <div class="form-group">
-            <label for="name">Nama:</label>
-            <input type="text" id="name" name="name">
-            <div class="error" id="nameError">Nama harus diisi dan minimal 2 karakter.</div>
-        </div>
-        
-        <div class="form-group">
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email">
-            <div class="error" id="emailError">Masukkan email yang valid.</div>
-        </div>
-        
-        <div class="form-group">
-            <label for="password">Password:</label>
-            <input type="password" id="password" name="password">
-            <div class="error" id="passwordError">Password minimal 8 karakter, harus mengandung huruf besar, kecil, angka, dan simbol.</div>
-        </div>
-        
-        <div class="form-group">
-            <label for="confirmPassword">Konfirmasi Password:</label>
-            <input type="password" id="confirmPassword" name="confirmPassword">
-            <div class="error" id="confirmError">Konfirmasi password harus sama dengan password.</div>
-        </div>
-        
-        <button type="submit">Daftar</button>
-    </form>
+    <script language = "javascrript">
+        <!-- window.alert("ini merupakan pesan untuk anda");
+            -->
+    </script>
+    </body>
+    </html>
+    <html>
+<head>
+    <title>skrip javascript</title>
+</head>
+<body>
+    percobaan memakai javascript:<br>
+    <script language = "javascript">
+        <!--
+            document.write("selamat mencoba javascript<br>");
+            document.write("semoga sukses!");
+            //-->
+            </script>
+            </body>
+            </html>
+<html>
+<head>
+    <title>pemasukan data</title>
+</head>
+<body>
+    <script language = "javascript">
+        <!--
+            var ma,a =prompt("siapa nama anda?","masukan nama anda");
+            document.write("hai, " + nama);
+            //-->
+             </script>
+             </body>
+             </html>
+<html>
+<head>
+    <title>contoh program javascript</title>
+    <script language="javascript">
+        function pesan() {
+            alert ("memanggil javascript lewat body onload")
+        }
+         </script>
+         </head>
+         <body onload="pesan()">
+         </body>
+         </html>
+<html>
+<head>
+    <title>contoh program javascript</title>
 
-    <script>
-        document.getElementById('registrationForm').addEventListener('submit', function(event) {
-            event.preventDefault(); // Mencegah submit default
+    <script language="javascript">
+        function test(val1, val2)
+        {
+            document.write("<br>" + "perkalian : val1*val2" + "<br>")
+            document.write(val1 * val2 + "<br>")
             
-            // Reset error messages
-            const errors = document.querySelectorAll('.error');
-            errors.forEach(error => error.style.display = 'none');
+            document.write("<br>" + "pembagian : val1/val2" + "<br>")
+            document.write(val1 / val2 + "<br>")
             
-            let isValid = true;
+            document.write("<br>" + "penjumlahan : val1+val2" + "<br>")
+            document.write(val1 + val2 + "<br>")
             
-            // Validasi Nama
-            const name = document.getElementById('name').value.trim();
-            if (name === '' || name.length < 2) {
-                document.getElementById('nameError').style.display = 'block';
-                isValid = false;
-            }
+            document.write("<br>" + "pengurangan : val1-val2" + "<br>")
+            document.write(val1 - val2 + "<br>")
             
-            // Validasi Email
-            const email = document.getElementById('email').value.trim();
-            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-            if (!emailRegex.test(email)) {
-                document.getElementById('emailError').style.display = 'block';
-                isValid = false;
-            }
-            
-            // Validasi Password
-            const password = document.getElementById('password').value;
-            const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
-            if (!passwordRegex.test(password)) {
-                document.getElementById('passwordError').style.display = 'block';
-                isValid = false;
-            }
-            
-            // Validasi Konfirmasi Password
-            const confirmPassword = document.getElementById('confirmPassword').value;
-            if (password !== confirmPassword) {
-                document.getElementById('confirmError').style.display = 'block';
-                isValid = false;
-            }
-            
-            // Jika valid, submit form (atau lakukan aksi lain)
-            if (isValid) {
-                alert('Form berhasil divalidasi! Data siap dikirim.');
-                // Di sini Anda bisa menambahkan kode untuk mengirim data ke server, misalnya dengan fetch()
-            }
-        });
+            document.write("<br>" + "modulus : val1%val2" + "<br>")
+            document.write(val1 % val2)
+        }
+        </script>
+        </head>
+        <body>
+            <input type="button" name="button1" value="arithmetic" onclick="test(9,4)">
+        </body>
+        </html>
+<html>
+<head>
+    <title>contoh if-else</title>
+</head>
+<body>
+    <script language = "javascript">
+        <!--
+            var nilai = prompt("nilai (0-100); ", 0);
+            var hasil = "";
+            if (nilai >= 60)
+            hasil = "lulus";
+        else 
+        hasil = "tidak lulus";
+    document.write("hasil: "+ hasil);
+    //-->
     </script>
 </body>
 </html>
+<html>
+<head>
+    <title>contoh program javascript</title>
+    <script language="javascript">
+        function test ()
+        {
+            val1 = window.prompt("input nilai (1-5):")
+            switch (val1)
+            {
+                case "1" :
+                    document.write("bilangan satu")
+                    break
+                case "2" :
+                    document.write("bilangan dua")
+                    break
+                case "3" :
+                    document.write("bilangan tiga")
+                    break
+                case "4" :
+                    document.write("bilangan empat")
+                    break
+                case "5" :
+                    document.write("bilangan lima")
+                    break
+                default :
+                    document.write("bilangan lainnya")
+            }
+        }
+        </script>
+        </head>
+        <body>
+            <input type="button" name="button" value="switch" onclick=test()>
+        </body>
+        </html>
+<html>
+<head>
+    <script language="javascript">
+        function test () {
+            var val1 = document.kirim.T1.value
+            
+            // Peringatan: Input dari form (val1) adalah string. 
+            // Untuk operasi aritmatika, sebaiknya dikonversi ke integer.
+            // Contoh: if (parseInt(val1) % 2 == 0)
+            
+            if (val1 % 2 == 0)
+                document.kirim.T2.value = "bilangan genap"
+            else
+                document.kirim.T2.value = "bilangan ganjil"
+        }
+    </script>
+</head>
+<body>
+    <form method="POST" name="kirim">
+        <p>BIL <input type="text" name="T1" size="20"></p>
+        <p>MERUPAKAN BIL <input type="text" name="T2" size="20"></p>
+        <p><input type="button" value="TEBAK" name="B1" onclick="test()"></p>
+    </form>
+</body>
+</html>
+<html>
+<head>
+    <title>objek document</title>
+</head>
+<body>
 
+<script language = "javascript">
+</script>
 
-<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/407f4eaf-eaa1-4338-9a2c-95cfd471ac7f" />
+<h1>tes</h1>
+<form>
+    <input type="button" value="Latar Belakang Hijau" onclick="ubahWarnaLB('GREEN')">
+    <input type="button" value="Latar Belakang Putih" onclick="ubahWarnaLB('WHITE')">
+    <input type="button" value="Teks Kuning" onclick="ubahWarnaLD('YELLOW')">
+    <input type="button" value="Teks Biru" onclick="ubahWarnaLD('BLUE')">
+</form>
+
+<script language = "javascript">
+</script>
+
+</body>
+</html>
+<!--
+File: daftar_menu.html
+//-->
+<html>
+<head>
+    <title>Daftar Menu</title>
+    <script>
+        function hitung(ele) {
+            var total = document.getElementById('total').value;
+            // Jika total kosong, set ke 0; jika tidak, parse nilainya.
+            total = (total ? parseInt(total) : 0);
+            
+            var harga = 0;
+
+            if (ele.checked) {
+                // Jika checkbox dicentang, tambahkan harga
+                harga = ele.value;
+                total += parseInt(harga); 
+            } else {
+                // Jika checkbox dihilangkan centangnya, kurangi harga
+                harga = ele.value;
+                if (total > 0) {
+                    total -= parseInt(harga);
+                }
+            }
+
+            // Tampilkan total baru
+            document.getElementById('total').value = total;
+        }
+    </script>
+</head>
+<body>
+    <h1>Daftar Menu Makanan</h1>
+    
+    <label><input type="checkbox" value="5000" id="menu1" onclick="hitung(this);"> Ayam Goreng Rp. 5.000</label><br>
+    <label><input type="checkbox" value="500" id="menu2" onclick="hitung(this);"> Tempe Goreng Rp. 500</label><br>
+    <label><input type="checkbox" value="2500" id="menu3" onclick="hitung(this);"> Telur Dadar Rp. 2.500</label><br>
+
+    <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/552eec42-6fa5-4f70-a751-9919eae1ce89" />
+    <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/c81cb749-2c02-47db-9269-464ea84c124f" />
+    <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/2c82adb3-fddc-4595-aa4f-6612880ba90f" />
+
 
 Kode ini menggunakan HTML, CSS, dan JavaScript vanilla untuk validasi formulir input sederhana.
 
@@ -162,3 +283,6 @@ Sisi Klien vs. Sisi Server : Kode ini hanya sisi klien; tambahkan validasi di ba
 Potensi Risiko : Pengguna dapat menonaktifkan JavaScript atau memanipulasi kode. Gunakan HTTPS dan masukan sanitasi.
 Pengembangan Lanjutan : Integrasikan dengan perpustakaan seperti jQuery untuk validasi real-time, atau React untuk komponen yang dapat digunakan kembali. Tambahkan validasi untuk field lain (misalnya, nomor telepon dengan regex internasional).
 Pengujian : Uji dengan berbagai input (valid/invalid) di browser berbeda. Gunakan alat seperti ESLint untuk kode bersih.
+    <strong>Total Bayar: Rp. <input id="total" type="text"></strong>
+</body>
+</html>
